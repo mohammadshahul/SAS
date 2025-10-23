@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>SAS- Student Admission Services</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="Free HTML Templates" name="keywords">
+    <meta content="Free HTML Templates" name="description">
+
+    
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/extra.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/lipis/flag-icons@6.6.6/css/flag-icons.min.css"/>
+</head>
+
+<body>
+    <section id="universities-section" class="py-5 bg-light">
+    <div class="container-fluid">
+        <h2 class="text-center display-6 fw-bold mb-4">Top Universities to <span class="text-primary">Study Abroad</span></h2>
+        
+        <ul class="nav nav-pills justify-content-center mb-4" id="countryTabs" role="tablist">
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="uk-tab" data-bs-toggle="pill" data-bs-target="#uk" type="button" role="tab" aria-controls="uk" aria-selected="false">
+                    <span class="flag-icon flag-icon-gb me-2"></span> United Kingdom
+                </button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="usa-tab" data-bs-toggle="pill" data-bs-target="#usa" type="button" role="tab" aria-controls="usa" aria-selected="false">
+                    <span class="flag-icon flag-icon-us me-2"></span> USA
+                </button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="germany-tab" data-bs-toggle="pill" data-bs-target="#germany" type="button" role="tab" aria-controls="germany" aria-selected="false">
+                    <span class="flag-icon flag-icon-de me-2"></span> Germany
+                </button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="canada-tab" data-bs-toggle="pill" data-bs-target="#canada" type="button" role="tab" aria-controls="canada" aria-selected="false">
+                    <span class="flag-icon flag-icon-ca me-2"></span> Canada
+                </button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link active" id="dubai-tab" data-bs-toggle="pill" data-bs-target="#dubai" type="button" role="tab" aria-controls="dubai" aria-selected="true">
+                    <span class="flag-icon flag-icon-ae me-2"></span> Dubai
+                </button>
+            </li>
+        </ul>
+        
+        <div class="tab-content">
+            <div class="tab-pane fade show active" id="dubai" role="tabpanel" aria-labelledby="dubai-tab">
+                <div class="row g-4 justify-content-center">
+                    
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card p-3 shadow-sm university-card d-flex flex-row align-items-center">
+                            <img src="https://via.placeholder.com/60x60?text=UB" class="university-logo me-3" alt="University of Birmingham Logo">
+                            <div class="flex-grow-1 text-start">
+                                <h5 class="card-title fw-bold mb-0">University of Birmingham</h5>
+                                <p class="text-muted mb-0">Dubai</p>
+                            </div>
+                            <span class="badge bg-warning text-dark rounded-pill">95+ Courses</span>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card p-3 shadow-sm university-card d-flex flex-row align-items-center">
+                            <img src="https://via.placeholder.com/60x60?text=MU" class="university-logo me-3" alt="Middlesex University Logo">
+                            <div class="flex-grow-1 text-start">
+                                <h5 class="card-title fw-bold mb-0">Middlesex University</h5>
+                                <p class="text-muted mb-0">Dubai</p>
+                            </div>
+                            <span class="badge bg-warning text-dark rounded-pill">64+ Courses</span>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card p-3 shadow-sm university-card d-flex flex-row align-items-center">
+                            <img src="https://via.placeholder.com/60x60?text=HWU" class="university-logo me-3" alt="Heriot-Watt University Logo">
+                            <div class="flex-grow-1 text-start">
+                                <h5 class="card-title fw-bold mb-0">Heriot-Watt University</h5>
+                                <p class="text-muted mb-0">Dubai</p>
+                            </div>
+                            <span class="badge bg-warning text-dark rounded-pill">54+ Courses</span>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card p-3 shadow-sm university-card d-flex flex-row align-items-center">
+                            <img src="https://via.placeholder.com/60x60?text=MU" class="university-logo me-3" alt="Manipal University Logo">
+                            <div class="flex-grow-1 text-start">
+                                <h5 class="card-title fw-bold mb-0">Manipal University</h5>
+                                <p class="text-muted mb-0">Dubai</p>
+                            </div>
+                            <span class="badge bg-warning text-dark rounded-pill">42+ Courses</span>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card p-3 shadow-sm university-card d-flex flex-row align-items-center">
+                            <img src="https://via.placeholder.com/60x60?text=DMU" class="university-logo me-3" alt="De Montfort University Logo">
+                            <div class="flex-grow-1 text-start">
+                                <h5 class="card-title fw-bold mb-0">De Montfort University</h5>
+                                <p class="text-muted mb-0">Dubai</p>
+                            </div>
+                            <span class="badge bg-warning text-dark rounded-pill">22+ Courses</span>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card p-3 shadow-sm university-card d-flex flex-row align-items-center">
+                            <img src="https://via.placeholder.com/60x60?text=AU" class="university-logo me-3" alt="Amity University Logo">
+                            <div class="flex-grow-1 text-start">
+                                <h5 class="card-title fw-bold mb-0">Amity University</h5>
+                                <p class="text-muted mb-0">Dubai</p>
+                            </div>
+                            <span class="badge bg-warning text-dark rounded-pill">11+ Courses</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            
+            <div class="tab-pane fade" id="uk" role="tabpanel" aria-labelledby="uk-tab">
+                <p class="text-center text-muted">More UK universities coming soon!</p>
+            </div>
+            <div class="tab-pane fade" id="usa" role="tabpanel" aria-labelledby="usa-tab">
+                <p class="text-center text-muted">More USA universities coming soon!</p>
+            </div>
+            <div class="tab-pane fade" id="germany" role="tabpanel" aria-labelledby="germany-tab">
+                <p class="text-center text-muted">More German universities coming soon!</p>
+            </div>
+            <div class="tab-pane fade" id="canada" role="tabpanel" aria-labelledby="canada-tab">
+                <p class="text-center text-muted">More Canadian universities coming soon!</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>

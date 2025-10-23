@@ -1,0 +1,50 @@
+/* Add this to your style.css */
+.text-primary {
+    color: #007bff !important; /* Bootstrap default primary blue, adjust if your blue is different */
+}
+
+.university-card {
+    border-radius: 10px;
+    transition: transform 0.2s, box-shadow 0.2s;
+    border: 1px solid #e0e0e0;
+    min-height: 120px; /* Give cards a minimum height for consistent layout */
+}
+
+.university-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1) !important;
+}
+
+.university-logo {
+    width: 60px; /* Adjust logo size */
+    height: 60px;
+    object-fit: contain; /* Ensure logo scales within its box */
+    border-radius: 8px; /* Slightly rounded corners for logos */
+}
+
+
+.flag-icon {
+    font-size: 1.2em; /* Adjust flag icon size */
+    vertical-align: middle; /* Align flag with text */
+}
+
+/* Style for the country pills */
+.nav-pills .nav-link {
+    color: #343a40; /* Darker text for inactive pills */
+    background-color: #f0f2f5; /* Light background for inactive pills */
+    margin: 0 5px; /* Spacing between pills */
+    border-radius: 25px; /* Rounded corners for pills */
+    padding: 8px 20px;
+    font-weight: 500;
+    transition: background-color 0.2s, color 0.2s, box-shadow 0.2s;
+}
+
+.nav-pills .nav-link:hover {
+    background-color: #e2e6ea;
+}
+
+.nav-pills .nav-link.active {
+    color: white; /* White text for active pill */
+    background-color: #0d6efd; /* Bootstrap primary blue for active pill background */
+    box-shadow: 0 2px 5px rgba(0, 123, 255, 0.2); /* Subtle shadow for active pill */
+}
