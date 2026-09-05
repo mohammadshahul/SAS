@@ -933,8 +933,8 @@ processing.</p>
     <script>
     
 const scriptURL = "https://script.google.com/macros/s/AKfycbzVC8OgeX5QfWw2AxdC3J0Hk9W3Fe3b7PJkdF6-qk4s5nkflRKtD1l2Zs62O1ntppQ/exec";
-
-const form = document.forms['contact-form']
+const form = document.querySelectorAll('form[name="contact-form"]');
+//const form = document.forms['contact-form']
 
 form.addEventListener('submit', e => {
   
