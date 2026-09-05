@@ -931,6 +931,25 @@ processing.</p>
     <script src="js/main.js"></script>
 
     <script>
+const scriptURL = "https://script.google.com/macros/s/AKfycbzVC8OgeX5QfWw2AxdC3J0Hk9W3Fe3b7PJkdF6-qk4s5nkflRKtD1l2Zs62O1ntppQ/exec";
+// Select ALL forms that have the name "contact-form"
+const forms = document.querySelectorAll('form[name="contact-form"]');
+
+// Loop through each form and attach the event listener
+forms.forEach(form => {
+  form.addEventListener('submit', e => {
+    e.preventDefault(); // stop redirect
+
+    fetch(scriptURL, { method: 'POST', body: new FormData(form) })
+      .then(response => alert("Thank you! we will contact you soon" ))
+      .then(() => { window.location.reload(); })
+	  .then(() => { form.reset(); })
+      .catch(error => console.error('Error!', error.message));
+  });
+});
+</script>
+    
+ <!--    <script>
     
 const scriptURL = "https://script.google.com/macros/s/AKfycbzVC8OgeX5QfWw2AxdC3J0Hk9W3Fe3b7PJkdF6-qk4s5nkflRKtD1l2Zs62O1ntppQ/exec";
 const form = document.querySelectorAll('form[name="contact-form"]');
@@ -945,7 +964,8 @@ form.addEventListener('submit', e => {
   .then(() => { window.location.reload(); })
   .catch(error => error('Error!', error.message))
 })	
-</script>
+</script> -->
+    
 <script>
 function scrollToDestination() {
     // 1. Get the element you want to scroll to
